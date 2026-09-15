@@ -49,7 +49,7 @@ app.use('/api/auth', authRoutes);
 app.get('/api/health', (req, res) => {
   res.json({
     message: 'Servidor Singapur funcionando correctamente',
-    status: 'OK'
+    status: 'oka'
   });
 });
 
